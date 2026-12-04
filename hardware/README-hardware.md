@@ -2,7 +2,7 @@
 Ein Multiswitch nach CRSF Multiswitch THT v1.1, TBD62083APG (NEG) bzw. TBD62783APG (POS), 8 Kanaele.
 
 - Last: 5-12V (VLOAD, JST PH 2 an CN2 - Achtung: max. ca. 2A je Kontakt; TVS P6KE18A), max. 500mA je Kanal.
-- R9-R16 (THT 1/4W) zwischen Treiber-Ausgang und Stiftleiste J1: kein Wert vorgegeben, der Anwender legt sie je Verbraucher aus, Leistung beachten.
+- R9-R16 (THT 1/4W) zwischen Treiber-Ausgang und Stiftleiste J1: kein Wert vorgegeben, der Anwender legt sie je Verbraucher aus, Leistung beachten. Zuordnung: R9 = Ausgang 1 ... R16 = Ausgang 8 (seit 2026-12-04, vorher umgekehrt).
 - R1-R8 (Wert vom Anwender, Empfehlung auf der Platine) + LED1-8 (3mm): Kontroll-LED je Kanal, vom Steuersignal Sn gegen GND.
 - Keine Pulldowns, keine Widerstaende in den UART-Leitungen.
 - ESP32 wird aus +5V von CN1 (BEC/Empfaenger) versorgt.
