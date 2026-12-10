@@ -2976,6 +2976,7 @@
 		(property "Reference" "G***"
 			(at 0.783299 0.365872 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "425ff5b6-8bb1-4ac3-b72b-a1fcd334aa93")
 			(effects
 				(font
@@ -31341,13 +31342,13 @@
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "CN2"
-			(at 1 -2.55 270)
+			(at 1 3.6 90)
 			(layer "F.SilkS")
 			(uuid "2694345a-4c5b-4844-85dc-c341c4a62c0e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -32679,7 +32680,7 @@
 			)
 		)
 	)
-	(gr_text "UART B\nRX TX + -"
+	(gr_text "PORT B\nRX TX + -"
 		(at 141.5 47.9 0)
 		(layer "F.SilkS")
 		(uuid "41d5ba5f-d059-418f-9216-c4a8b3ad24f2")
@@ -32690,8 +32691,8 @@
 			)
 		)
 	)
-	(gr_text "+ - "
-		(at 133.25 86.7 90)
+	(gr_text "+ -"
+		(at 133.25 84.3 90)
 		(layer "F.SilkS")
 		(uuid "4cf3904d-5021-4bfa-ae29-97003f3fc4d3")
 		(effects
@@ -32712,18 +32713,7 @@
 				(thickness 0.1)
 			)
 		)
-	)
-	(gr_text "LED7"
-		(at 180.7 39.7 0)
-		(layer "F.SilkS")
-		(uuid "51ae5146-c070-43f8-a933-e413bc18d88a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
+	)
 	(gr_text "ESP32-C3 SuperMini"
 		(at 131.3 69.07 0)
 		(layer "F.SilkS")
@@ -32735,18 +32725,7 @@
 			)
 			(justify left bottom)
 		)
-	)
-	(gr_text "LED5\n"
-		(at 170.6 39.7 0)
-		(layer "F.SilkS")
-		(uuid "679b4ea4-5cc1-4c98-b88b-ffd28933e67b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
+	)
 	(gr_text "P6KE18A"
 		(at 139.72 81.9 0)
 		(layer "F.SilkS")
@@ -32758,31 +32737,7 @@
 			)
 			(justify left bottom)
 		)
-	)
-	(gr_text "LED2"
-		(at 153.2 40.3 0)
-		(layer "F.SilkS")
-		(uuid "72761d85-3448-4d44-a6bd-c85933886cbc")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "LED1"
-		(at 148 40.3 0)
-		(layer "F.SilkS")
-		(uuid "82fb768e-2a80-425b-8f84-26658a62483f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
+	)
 	(gr_text "5V-12V"
 		(at 125.07 80.3 0)
 		(layer "F.SilkS")
@@ -32794,18 +32749,7 @@
 			)
 			(justify left bottom)
 		)
-	)
-	(gr_text "LED8"
-		(at 185.8 39.7 0)
-		(layer "F.SilkS")
-		(uuid "969c1c8a-a9ca-475f-880d-c66ff0a0af48")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
+	)
 	(gr_text "8"
 		(at 188.9 62.1 90)
 		(layer "F.SilkS")
@@ -32817,7 +32761,7 @@
 			)
 		)
 	)
-	(gr_text "UART A (IN)\nTX RX + -"
+	(gr_text "PORT A (CRSF)\nTX RX + -"
 		(at 134.6 53.1 90)
 		(layer "F.SilkS")
 		(uuid "b98efbd2-5dae-4dbf-81a4-fec51493bad0")
@@ -32861,30 +32805,7 @@
 			)
 			(justify left bottom)
 		)
-	)
-	(gr_text "LED6\n"
-		(at 175.7 39.7 0)
-		(layer "F.SilkS")
-		(uuid "d597bfbb-0d4d-441e-9e57-90b5fddbe83e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "LED3"
-		(at 158.4 40.3 0)
-		(layer "F.SilkS")
-		(uuid "e46cd68d-5ce3-4738-b323-78a24d6727f0")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
+	)
 	(gr_text "Ausgänge"
 		(at 180.8 74.4 90)
 		(layer "F.SilkS")
@@ -32896,18 +32817,7 @@
 			)
 			(justify left bottom)
 		)
-	)
-	(gr_text "LED4"
-		(at 165.5 39.7 0)
-		(layer "F.SilkS")
-		(uuid "ed3ee31c-5d96-40f0-b933-95a70facfc31")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
+	)
 	(gr_text "2"
 		(at 189.2 77.4 90)
 		(layer "F.SilkS")
