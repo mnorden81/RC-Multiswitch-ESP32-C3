@@ -7,9 +7,9 @@ Ein Multiswitch nach CRSF Multiswitch THT v1.1, TBD62083APG (NEG) bzw. TBD62783A
 - Keine Pulldowns, keine Widerstaende in den UART-Leitungen.
 - ESP32 wird aus +5V von CN1 (BEC/Empfaenger) versorgt.
 - S0..S7 = IO0..IO7; UART A (Eingang): RX=IO20, TX=IO21; UART B (zusaetzlich): TX=IO10, RX=IO8. Adresse per Firmware/Web-UI/Lua.
-- UART-Buchsen CN1, J5 (und J6 beim S3) als JST-GH (SMD-only, kein THT-Typ; Footprint BM04B-GHS-TBT). CN1 (UART A): 1 GND, 2 +5V, 3 RX, 4 TX. J5 (UART B): 1 GND, 2 +5V, 3 TX, 4 RX (1:1-Kabel zum naechsten Modul).
+- UART-Buchsen CN1, J5 (und J6 beim S3) als JST PH 4 horizontal (S4B-PH-K, bedrahtet). CN1 (UART A): 1 GND, 2 +5V, 3 RX, 4 TX. J5 (UART B): 1 GND, 2 +5V, 3 TX, 4 RX (1:1-Kabel zum naechsten Modul).
 
-Zu pruefen: Pad-Namen am realen Board, Treiber-Erwaermung bei mehreren Kanaelen mit 500mA. Kein ERC, keine Firmware getestet.
+Zu pruefen: Pad-Namen am realen Board, Treiber-Erwaermung bei mehreren Kanaelen mit 500mA. ERC/DRC in KiCad noch ausfuehren, Gerber vor einer Bestellung neu exportieren.
 
 ## Board: ESP32-C3 SuperMini (v0.3)
 - Symbol-Pads = Pad-Nummern des Boards laut mrtnvgr/KiCad_ESP32-C3-SuperMini (rechte Reihe 1..8 von unten: IO0-IO4, 3V3, GND, 5V; linke Reihe 9..16 von oben: IO5-IO10, IO20, IO21).
