@@ -151,13 +151,13 @@ GitHub baut die Firmware bei jeder Änderung automatisch (Workflow „Firmware b
 - `docs/`: Projektbeschreibung, Hardware-Beschreibung und Firmware-Spezifikation.
 
 ## Stand
+- **Platine NEG (negativ schaltend) am 12.12.2026 aufgebaut und erfolgreich getestet.** Die POS-Variante ist noch nicht gebaut.
 - Hardware: zwei KiCad-Projekte, NEG v0.3 (TBD62083APG, negativ schaltend) und POS v0.1 (TBD62783APG, positiv schaltend). Bestueckungsdruck am 10.12.2026 ueberarbeitet. ERC/DRC in KiCad noch ausfuehren, vor einer Bestellung die Gerber-Dateien neu exportieren.
-- Firmware: v5.07 (Werkseinstellung, RC_Common 1.7.0), baut fuer C3, S3 und ESP32 (Basis/TXRX). Hardware-Tests bisher auf dem S3 (v5.05 am 30.11.2026), v5.06 und v5.07 noch nicht auf Hardware getestet. Jede neue Version oben in der CHANGELOG.md wird beim Merge automatisch als Release fuer den Web-Flasher freigegeben (im Repo RC-Multiswitch-ESP32-S3, gleiche Firmware).
+- Firmware: v5.07 (Werkseinstellung, RC_Common 1.7.0), baut fuer C3, S3 und ESP32 (Basis/TXRX). Auf der C3- und der S3-Platine (NEG) am 12.12.2026 erfolgreich getestet, davor v5.05 am 30.11.2026 auf dem S3. Jede neue Version oben in der CHANGELOG.md wird beim Merge automatisch als Release fuer den Web-Flasher freigegeben (im Repo RC-Multiswitch-ESP32-S3, gleiche Firmware).
 
 ## Offene Punkte
-- Pad-Namen und Footprint am realen Board pruefen
 - Erwaermung des Treibers bei mehreren Kanaelen mit 500 mA pruefen
-- Firmware auf Hardware testen (Einzelmodul und Kette mit 2-3 Modulen)
+- Kette mit 2-3 Modulen testen (Abnahmepruefung), POS-Variante aufbauen und testen
 - IO2-Strapping (Ausgang 3) beim ersten Aufbau pruefen
 
 ## Prüfstand (WebUI und Lua im Browser)
