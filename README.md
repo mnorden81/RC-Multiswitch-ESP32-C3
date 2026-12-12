@@ -54,7 +54,7 @@ Board: ESP32-C3 SuperMini
 
 ### Hinweise
 - IO8 haengt beim SuperMini an der Onboard-LED, IO9 am BOOT-Taster. UART B RX liegt auf IO8.
-- **Risiko IO2 (Ausgang 3):** IO2 ist ein Strapping-Pin und muss beim Einschalten HIGH sein. LED3/R3 und der Treiber-Eingang koennen ihn nach LOW ziehen, der C3 startet dann evtl. nicht sicher. Die Platine bleibt so (bereits bestellt). Beim ersten Aufbau mehrmals ein- und ausschalten; Abhilfe siehe [firmware/README.md](firmware/README.md#bekanntes-risiko-c3-io2-ausgang-3-ist-ein-strapping-pin).
+- **Risiko IO2 (Ausgang 3):** IO2 ist ein Strapping-Pin und muss beim Einschalten HIGH sein. LED3/R3 und der Treiber-Eingang koennen ihn nach LOW ziehen, der C3 startet dann evtl. nicht sicher. Die Platine bleibt so (bereits bestellt). Beim ersten Aufbau mehrmals ein- und ausschalten; Abhilfe siehe [firmware/README.md](firmware/README.md#bekanntes-risiko-c3-io2-ausgang-3-ist-ein-strapping-pin). Beim Aufbau und Test am 12.12.2026 ist der C3 jedes Mal sauber gestartet.
 - Footprint ESP32-C3-SuperMini_THT ist eine eigene Zeichnung (2x8, 2,54 mm, Reihenabstand 15,24 mm). Vor der Fertigung 1:1 am echten Board pruefen.
 
 ## Firmware (v5.07)
@@ -158,7 +158,6 @@ GitHub baut die Firmware bei jeder Änderung automatisch (Workflow „Firmware b
 ## Offene Punkte
 - Erwaermung des Treibers bei mehreren Kanaelen mit 500 mA pruefen
 - Kette mit 2-3 Modulen testen (Abnahmepruefung), POS-Variante aufbauen und testen
-- IO2-Strapping (Ausgang 3) beim ersten Aufbau pruefen
 
 ## Prüfstand (WebUI und Lua im Browser)
 
